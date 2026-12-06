@@ -6,11 +6,17 @@ Software Engineer focused on backend development and AI engineering. Interested 
 </h2>
 
 ## 🔭 I'm currently working on
-
 - MPA Marine Spatial Hackathon 2026–2027
 
 ## 🌱 I’m currently learning 
 - Physics Simulation with c++
+
+## 🛠️ Tech Stack
+- **Languages:** Python, cpp, SQL, JavaScript
+- **Frameworks & Tools:** Docker, Git, FastAPI, React
+
+## ⚡ Fun fact: 
+- I love going to 24/7 cafe ☕️ while grinding for hackathon
 
 ### Connect with me
 <div style="display: inline-flex; align-items: center; gap: 8px;">
@@ -21,10 +27,3 @@ Software Engineer focused on backend development and AI engineering. Interested 
         <img src="./discord.svg" alt="Naing | Discord" width="22px"/>
     </a>
 </div>
-
-### 🛠️ Tech Stack
-* **Languages:** Python, cpp, SQL, JavaScript
-* **Frameworks & Tools:** Docker, Git, FastAPI, React
-
-### Fun fact: 
-- I love going to 24/7 cafe ☕️ while grinding for hackathon 
