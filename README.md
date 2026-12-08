@@ -20,10 +20,10 @@ Software Engineer focused on backend development and AI engineering. Interested 
 
 ### Connect with me
 <div style="display: inline-flex; align-items: center; gap: 8px;">
-    <a href="https://www.linkedin.com/in/khaing-yati-naing">
+    <a href="https://www.linkedin.com/in/khaing-yati-naing", target="_blank">
         <img src="./linkedin.svg" alt="Naing | LinkedIn" width="22px"/>
     </a>
-    <a href="https://discord.com/users/1265503745593049118">
+    <a href="https://discord.com/users/1265503745593049118", target="_blank">
         <img src="./discord.svg" alt="Naing | Discord" width="22px"/>
     </a>
 </div>
